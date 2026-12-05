@@ -1,0 +1,8 @@
+Field,Description
+Entity,Country or territory name
+Code,Country or territory code
+Year,Observation year
+Obesity prevalence,Age-standardised adult obesity prevalence (%)
+GDP per capita,Constant international dollars at 2021 prices
+World region according to OWID,One of six OWID world regions
+Log10 GDP per capita,"Base-10 transformed GDP, derived in the correlation dataset"
