@@ -410,7 +410,17 @@ Figure 1 is evaluated as a benchmark-year small-multiple comparison, Figure 2 as
 
 ---
 
-## 15. Main Findings
+## 15. Peer-Feedback Revision and Individual Contribution
+
+As Team 04’s Quality Reviewer, I checked the notebook’s data-cleaning and country-year coverage, compared the reported correlations and regional summaries with the figures, and reviewed whether the conclusions stayed within what the data support. These checks helped keep missing values, changing coverage, and non-causal interpretation visible.
+
+The three figures tell related but distinct parts of the story: the benchmark scatterplots show country-level GDP-obesity associations at selected years; the annual correlation chart tracks how that pooled association changes; and the regional chart tracks median obesity prevalence within each region. The pooled association can weaken while regional medians rise because the figures summarize different dimensions of the data; this pattern alone does not explain why either trend occurred.
+
+Following classmate feedback, I made the reviewer contribution more specific, added this chart-to-chart explanation, and removed future-tense submission notes from the portfolio materials. The revision is recorded in this repository’s Git history.
+
+---
+
+## 16. Main Findings
 
 1. GDP per capita is positively associated with adult obesity prevalence across countries in all five benchmark years.
 2. The association is moderate, and countries with similar GDP per capita can have substantially different obesity prevalence.
@@ -420,7 +430,7 @@ Figure 1 is evaluated as a benchmark-year small-multiple comparison, Figure 2 as
 
 ---
 
-## 16. Interpretation Boundaries and Known Limitations
+## 17. Interpretation Boundaries and Known Limitations
 
 - The data are observational, so correlation does not establish causation.
 - GDP per capita does not include diet, physical activity, urbanisation, inequality, healthcare, policy, age structure, or culture.
@@ -431,7 +441,7 @@ Figure 1 is evaluated as a benchmark-year small-multiple comparison, Figure 2 as
 
 ---
 
-## 17. Troubleshooting
+## 18. Troubleshooting
 
 ### `FileNotFoundError`
 
@@ -479,7 +489,7 @@ Check that:
 
 ---
 
-## 18. Public Repository and Demo Video
+## 19. Public Repository and Demo Video
 
 **Personal portfolio repository:** https://github.com/honganhnguyen18/cisc7204-semester-project
 
@@ -490,7 +500,7 @@ This repository is my portfolio copy of the Team 04 project archive. The origina
 
 ---
 
-## 19. Data Sources
+## 20. Data Sources
 
 The project uses public country-level data delivered through Our World in Data, with adult obesity estimates originating from the World Health Organization Global Health Observatory and GDP per capita data compiled from international economic sources, including the World Bank and related providers.
 
@@ -505,6 +515,6 @@ The detailed academic references and methodological discussion are provided in t
 
 ---
 
-## 20. Responsible Use
+## 21. Responsible Use
 
 This archive is provided for academic review and reproducibility. The results describe broad country-level patterns and should not be used to infer individual health outcomes or direct causal effects. Any reuse should preserve the original source acknowledgement and the interpretation limitations stated above.
